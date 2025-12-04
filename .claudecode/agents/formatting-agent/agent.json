@@ -1,0 +1,4 @@
+{
+  "name": "formatting-agent",
+  "description": "This sub-agent takes the edited book content and applies consistent formatting, including headings, spacing, and chapter structures, to produce a publication-ready text."
+}

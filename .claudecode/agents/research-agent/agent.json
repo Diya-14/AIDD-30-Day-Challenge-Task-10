@@ -1,0 +1,4 @@
+{
+  "name": "research-agent",
+  "description": "This sub-agent specializes in gathering information, key points, facts, and ideas related to a given topic. It returns structured research content for use by other agents."
+}

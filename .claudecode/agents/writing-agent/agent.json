@@ -1,0 +1,4 @@
+{
+  "name": "writing-agent",
+  "description": "This sub-agent takes structured research content and an outline to produce well-written, coherent, and clear chapters for the book."
+}
